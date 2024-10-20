@@ -1,4 +1,4 @@
-# # Group Meetings:
+# Group Meetings:
 ### 30.09.2024
 Requirements Analysis and initial ReadMe.
 
